@@ -1,0 +1,7 @@
+# Robots.txt for WEB-DEVS Agency
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://web-devs-agency.ai.studio/sitemap.xml
+

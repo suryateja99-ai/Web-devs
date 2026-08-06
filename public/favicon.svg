@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="emeraldTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+
+    <linearGradient id="silverWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Dark rounded background for crisp browser tab visibility -->
+  <rect width="100" height="100" rx="22" fill="#0a0a0a" />
+
+  <!-- Top Arc -->
+  <path
+    d="M 45,18 C 65,14 85,25 85,45"
+    fill="none"
+    stroke="url(#emeraldTeal)"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+
+  <!-- Bottom Arc -->
+  <path
+    d="M 55,82 C 35,86 15,75 15,55"
+    fill="none"
+    stroke="url(#emeraldTeal)"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+
+  <!-- 'W' Emblem -->
+  <path
+    d="M 16,28 L 32,74 L 46,40 L 58,74 L 72,28 L 62,28 L 52,58 L 42,34 L 32,58 L 24,28 Z"
+    fill="url(#silverWhite)"
+  />
+
+  <!-- 'D' Emblem Curve -->
+  <path
+    d="M 46,38 L 62,38 C 76,38 84,48 84,60 C 84,72 76,80 62,80 L 46,80 Z"
+    fill="url(#emeraldTeal)"
+  />
+
+  <!-- Crisp Code Symbol '</>' -->
+  <text
+    x="63"
+    y="63"
+    font-size="16"
+    font-weight="900"
+    font-family="monospace"
+    fill="#ffffff"
+    text-anchor="middle"
+  >&lt;/&gt;</text>
+</svg>

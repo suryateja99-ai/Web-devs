@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Main Homepage -->
+  <url>
+    <loc>https://web-devs-agency.ai.studio/</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://web-devs-agency.ai.studio/images/hero_business_growth.jpg</image:loc>
+      <image:title>WEB-DEVS Web Development and Mobile App Services</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://web-devs-agency.ai.studio/images/case_studies_showcase.jpg</image:loc>
+      <image:title>WEB-DEVS Case Studies and Portfolio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://web-devs-agency.ai.studio/images/app_enhancement_modernization.jpg</image:loc>
+      <image:title>Web App Modernization and Performance Optimization</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://web-devs-agency.ai.studio/images/ai_voice_client_dealing.jpg</image:loc>
+      <image:title>AI Voice Automation for Business Clients</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://web-devs-agency.ai.studio/images/software_process_workflow.jpg</image:loc>
+      <image:title>WEB-DEVS Agile Software Process Workflow</image:title>
+    </image:image>
+  </url>
+
+</urlset>
